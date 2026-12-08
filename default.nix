@@ -57,8 +57,8 @@ let
     src = fetchFromGitHub {
       owner = "Snowy-Fluffy";
       repo = "freshGram";
-      rev = "ca5f99e72586b5c76ec701b88955f86a5d05ff26";
-      hash = "sha256-/rXs2PZT3MKfD1mPb0LdgEmJ/o6TUBTXX6mvccW3kQw=";
+      rev = "573a189793c77d277cbc6cbf94d0e447abd10560";
+      hash = "sha256-BMinXF9nIAommiF6GuaavMlPmmkHPmWV50/MoR+rOwA=";
       fetchSubmodules = true;
     };
 
